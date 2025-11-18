@@ -1,0 +1,25 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: http://localhost/pharmacy_college/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /php/
+Disallow: /python/
+Disallow: /database/
+
+# Allow important pages
+Allow: /index.html
+Allow: /about.html
+Allow: /courses.html
+Allow: /blog.html
+Allow: /contact.html
+Allow: /login.html
+Allow: /registration.html
+
+# Disallow sensitive files
+Disallow: /*.sql$
+Disallow: /*.py$
+Disallow: /*.log$

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - New Prestige College of Pharmacy</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                </div>
+                <span class="brand-text">New Prestige College of Pharmacy</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="courses.html" class="nav-link">Courses</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="nav-link btn-outline">Login</a>
+                <a href="registration.html" class="nav-link btn-primary">Register</a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">College Blog</h1>
+                <p class="page-subtitle">Stay updated with our latest news, achievements, and events</p>
+            </div>
+        </section>
+
+        <section class="blog-section">
+            <div class="container">
+                <div class="blog-tabs">
+                    <button class="tab-btn active" data-tab="mission">Our Mission</button>
+                    <button class="tab-btn" data-tab="events">Events Gallery</button>
+                    <button class="tab-btn" data-tab="college-achievements">College Achievements</button>
+                    <button class="tab-btn" data-tab="student-achievements">Student Achievements</button>
+                </div>
+
+                <!-- Our Mission -->
+                <div class="tab-content active" id="mission">
+                    <div class="mission-content">
+                        <div class="mission-text">
+                            <h2>Our Mission</h2>
+                            <p class="lead">To provide comprehensive pharmaceutical education that prepares competent, ethical, and innovative pharmacy professionals who contribute to improving global healthcare outcomes.</p>
+                            
+                            <div class="mission-points">
+                                <div class="mission-point">
+                                    <h3>Academic Excellence</h3>
+                                    <p>We strive to deliver world-class pharmaceutical education through innovative teaching methodologies, cutting-edge research, and industry-relevant curriculum that prepares our students for the evolving healthcare landscape.</p>
+                                </div>
+                                <div class="mission-point">
+                                    <h3>Research & Innovation</h3>
+                                    <p>Our commitment to advancing pharmaceutical sciences through groundbreaking research, fostering a culture of innovation, and contributing to the development of new therapeutic solutions for global health challenges.</p>
+                                </div>
+                                <div class="mission-point">
+                                    <h3>Community Service</h3>
+                                    <p>We are dedicated to serving our community through healthcare outreach programs, pharmaceutical consultations, and educating the public about proper medication use and health awareness.</p>
+                                </div>
+                                <div class="mission-point">
+                                    <h3>Professional Ethics</h3>
+                                    <p>Instilling strong ethical values and professional responsibility in our students, ensuring they become trusted healthcare providers committed to patient safety and pharmaceutical integrity.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mission-image">
+                            <img src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Pharmacy Research" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Events Gallery -->
+                <div class="tab-content" id="events">
+                    <h2>Events Gallery</h2>
+                    <div class="events-grid">
+                        <div class="event-card">
+                            <img src="https://images.pexels.com/photos/7034711/pexels-photo-7034711.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Annual Pharmacy Conference" />
+                            <div class="event-info">
+                                <h3>Annual Pharmacy Conference 2024</h3>
+                                <p class="event-date">December 15, 2024</p>
+                                <p>Our annual conference brought together industry experts, researchers, and students to discuss the latest advancements in pharmaceutical sciences.</p>
+                            </div>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://images.pexels.com/photos/356040/pexels-photo-356040.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Research Symposium" />
+                            <div class="event-info">
+                                <h3>Student Research Symposium</h3>
+                                <p class="event-date">November 20, 2024</p>
+                                <p>Students presented their innovative research projects in drug discovery, formulation development, and clinical pharmacy.</p>
+                            </div>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://images.pexels.com/photos/5726794/pexels-photo-5726794.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Industry Visit" />
+                            <div class="event-info">
+                                <h3>Pharmaceutical Industry Visit</h3>
+                                <p class="event-date">October 10, 2024</p>
+                                <p>Students visited leading pharmaceutical manufacturing facilities to gain hands-on experience in industrial pharmacy practices.</p>
+                            </div>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://images.pexels.com/photos/8867482/pexels-photo-8867482.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Health Camp" />
+                            <div class="event-info">
+                                <h3>Community Health Camp</h3>
+                                <p class="event-date">September 25, 2024</p>
+                                <p>Our students and faculty organized a free health screening camp, providing medication counseling and health education to the community.</p>
+                            </div>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Graduation Ceremony" />
+                            <div class="event-info">
+                                <h3>Graduation Ceremony 2024</h3>
+                                <p class="event-date">August 15, 2024</p>
+                                <p>Celebrated the achievements of our graduating class with a memorable ceremony attended by families, faculty, and industry partners.</p>
+                            </div>
+                        </div>
+                        <div class="event-card">
+                            <img src="https://images.pexels.com/photos/8867367/pexels-photo-8867367.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Workshop" />
+                            <div class="event-info">
+                                <h3>Clinical Pharmacy Workshop</h3>
+                                <p class="event-date">July 30, 2024</p>
+                                <p>Intensive workshop on clinical pharmacy practices, drug interactions, and patient counseling techniques led by experienced clinical pharmacists.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- College Achievements -->
+                <div class="tab-content" id="college-achievements">
+                    <h2>College Achievements</h2>
+                    <div class="achievements-list">
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"/>
+                                </svg>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>NAAC A+ Accreditation</h3>
+                                <p class="achievement-date">2024</p>
+                                <p>Received the highest NAAC A+ accreditation for excellence in pharmaceutical education and infrastructure.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"/>
+                                </svg>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Best Pharmacy College Award</h3>
+                                <p class="achievement-date">2023</p>
+                                <p>Recognized as the "Best Pharmacy College" by the State Pharmaceutical Council for outstanding academic performance.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"/>
+                                </svg>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Research Excellence Award</h3>
+                                <p class="achievement-date">2023</p>
+                                <p>Faculty research on novel drug delivery systems received the National Research Excellence Award from the Pharmaceutical Research Association.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"/>
+                                </svg>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Industry Partnership Excellence</h3>
+                                <p class="achievement-date">2022</p>
+                                <p>Established partnerships with 25+ leading pharmaceutical companies for student internships and placement opportunities.</p>
+                            </div>
+                        </div>
+                        <div class="achievement-item">
+                            <div class="achievement-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 9l6 6 6-6"/>
+                                </svg>
+                            </div>
+                            <div class="achievement-content">
+                                <h3>Digital Innovation in Education</h3>
+                                <p class="achievement-date">2022</p>
+                                <p>Successfully implemented advanced digital learning platforms and virtual laboratory simulations during the pandemic.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Achievements -->
+                <div class="tab-content" id="student-achievements">
+                    <h2>Student Achievements</h2>
+                    <div class="student-achievements-grid">
+                        <div class="student-achievement-card">
+                            <div class="student-image">
+                                <img src="https://images.pexels.com/photos/5327921/pexels-photo-5327921.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Priya Sharma" />
+                            </div>
+                            <div class="student-info">
+                                <h3>Priya Sharma</h3>
+                                <p class="student-course">M.Pharma 2024</p>
+                                <p class="achievement-desc">Winner of the National Young Pharmacist Award for research in targeted drug delivery systems.</p>
+                                <span class="achievement-badge">National Award</span>
+                            </div>
+                        </div>
+                        <div class="student-achievement-card">
+                            <div class="student-image">
+                                <img src="https://images.pexels.com/photos/5452293/pexels-photo-5452293.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Rahul Kumar" />
+                            </div>
+                            <div class="student-info">
+                                <h3>Rahul Kumar</h3>
+                                <p class="student-course">B.Pharma 2024</p>
+                                <p class="achievement-desc">Secured placement at top pharmaceutical company with highest package in college history.</p>
+                                <span class="achievement-badge">Placement Excellence</span>
+                            </div>
+                        </div>
+                        <div class="student-achievement-card">
+                            <div class="student-image">
+                                <img src="https://images.pexels.com/photos/8867482/pexels-photo-8867482.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Anjali Patel" />
+                            </div>
+                            <div class="student-info">
+                                <h3>Anjali Patel</h3>
+                                <p class="student-course">D.Pharma 2024</p>
+                                <p class="achievement-desc">State topper in D.Pharma examinations with 98% marks and received merit scholarship.</p>
+                                <span class="achievement-badge">State Topper</span>
+                            </div>
+                        </div>
+                        <div class="student-achievement-card">
+                            <div class="student-image">
+                                <img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Vikash Singh" />
+                            </div>
+                            <div class="student-info">
+                                <h3>Vikash Singh</h3>
+                                <p class="student-course">M.Pharma 2023</p>
+                                <p class="achievement-desc">Published research paper in international pharmaceutical journal on novel antimicrobial compounds.</p>
+                                <span class="achievement-badge">Research Publication</span>
+                            </div>
+                        </div>
+                        <div class="student-achievement-card">
+                            <div class="student-image">
+                                <img src="https://images.pexels.com/photos/5452293/pexels-photo-5452293.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sneha Gupta" />
+                            </div>
+                            <div class="student-info">
+                                <h3>Sneha Gupta</h3>
+                                <p class="student-course">B.Pharma 2023</p>
+                                <p class="achievement-desc">Won Best Student Entrepreneur Award for developing innovative pharmacy management app.</p>
+                                <span class="achievement-badge">Innovation Award</span>
+                            </div>
+                        </div>
+                        <div class="student-achievement-card">
+                            <div class="student-image">
+                                <img src="https://images.pexels.com/photos/8867367/pexels-photo-8867367.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Amit Yadav" />
+                            </div>
+                            <div class="student-info">
+                                <h3>Amit Yadav</h3>
+                                <p class="student-course">D.Pharma 2023</p>
+                                <p class="achievement-desc">Received Excellence in Community Service Award for organizing health awareness campaigns.</p>
+                                <span class="achievement-badge">Service Excellence</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">New Prestige College of Pharmacy</h3>
+                    <p class="footer-text">Excellence in pharmaceutical education and research since 2010.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Programs</h4>
+                    <ul class="footer-links">
+                        <li><a href="courses.html#mpharma">M.Pharma</a></li>
+                        <li><a href="courses.html#bpharma">B.Pharma</a></li>
+                        <li><a href="courses.html#dpharma">D.Pharma</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Contact Info</h4>
+                    <p class="footer-text">123 Pharmacy Street<br>Medical City, State 12345<br>Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 New Prestige College of Pharmacy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/blog.js"></script>
+</body>
+</html>
